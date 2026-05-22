@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Rwanda Hotels | Book Now</title>
+    <style>
+	
+ /* Consistent Header */
+        header {
+            background-color: #2c5f2d;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        
+            width: 100%;
+			
+        }
+}
+
+	nav {
+  background-color: #1e401f;
+  padding: 15px;
+  position: fixed;
+  top: 80px;
+  width: 100%;
+  z-index: 1000;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  padding: 5px 10px;
+  border-radius: 3px;
+  transition: background-color 0.3s;
+}
+
+nav a:hover {
+  background-color: #3e7d41;
+}
+
+nav a.active {
+  color: #ffffff;
+  background-color: #ffc107;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+        :root {
+            --primary-color: #2c5f2d;
+            --secondary-color: #97bc62;
+            --accent-color: #ffe77a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            background: linear-gradient(45deg, #f8f9fa, #e9ecef);
+        }
+
+        /* Navigation & Login */
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 2rem;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        /* Hotel Cards Grid */
+        .hotels-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            padding: 4rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hotel-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+        }
+
+        .hotel-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .hotel-image {
+            height: 250px;
+            width: 100%;
+            object-fit: cover;
+            border-bottom: 4px solid var(--secondary-color);
+        }
+
+        .hotel-info {
+            padding: 1.5rem;
+            position: relative;
+        }
+
+        .price-tag {
+            background: var(--primary-color);
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 20px;
+            position: absolute;
+            top: -20px;
+            right: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .amenities {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin: 1rem 0;
+        }
+
+        .amenities li {
+            background: var(--accent-color);
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.9rem;
+        }
+
+        /* Login Form Styling */
+        .login-form {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            border-radius: 15px;
+            width: 350px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: fixed;
+            top: 50%;
+            right: 5%;
+            transform: translateY(-50%);
+        }
+
+        .login-form h2 {
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        input {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            transition: border-color 0.3s;
+        }
+
+        input:focus {
+            border-color: var(--primary-color);
+            outline: none;
+        }
+
+        .login-btn {
+            background: var(--primary-color);
+            color: white;
+            width: 100%;
+            padding: 1rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .login-btn:hover {
+            background: #1f4b20;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .login-form {
+                position: static;
+                width: 90%;
+                margin: 2rem auto;
+                transform: none;
+            }
+
+            .hotels-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+		<h1>Welcome to Rwanda Tourist Guide</h1>
+	  <nav>
+		<a href="home.html">Home</a>
+			<a href="place.html">Places</a>
+			<a href="culture.HTML">Culture</a>
+			<a href="food.html" >Food</a>
+			<a href="hotels.html" class="active">Hotels</a>
+			<a href="activities.html">Activities</a>
+			<a href="contact.html">Contact</a>
+			<a href="about.html">About</a>
+	  </nav>
+	</header>
+
+    <!-- Hotel Listings -->
+    <div class="hotels-grid">
+        <!-- Kigali Serena Hotel -->
+        <div class="hotel-card">
+            <img src="hott.jpeg"
+                 class="hotel-image">
+            <div class="hotel-info">
+                <div class="price-tag">$250/night</div>
+                <h2>Kigali Serena Hotel</h2>
+                <p class="location">📍 KN 3 Avenue, Kigali</p>
+                <ul class="amenities">
+                    <li>🏊 Infinity Pool</li>
+                    <li>🍳 Free Breakfast</li>
+                    <li>💼 Business Center</li>
+                    <li>🚗 Free Shuttle</li>
+                </ul>
+                <button class="book-btn">Book Now</button>
+            </div>
+        </div>
+
+        <!-- Lake Kivu Lodge -->
+        <div class="hotel-card">
+            <img src="kivu.webp" class="hotel-image">
+            <div class="hotel-info">
+                <div class="price-tag">$180/night</div>
+                <h2>Lake Kivu Lodge</h2>
+                <p class="location">📍 Rubavu District</p>
+                <ul class="amenities">
+                    <li>🏖️ Private Beach</li>
+                    <li>🚤 Boat Tours</li>
+                    <li>🍸 Sunset Bar</li>
+                    <li>🧘 Spa Services</li>
+                </ul>
+                <button class="book-btn">Book Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Form -->
+    <form class="login-form">
+        <h2>Member Login</h2>
+        <div class="form-group">
+            <input type="email" placeholder="Email Address" required>
+        </div>
+        <div class="form-group">
+            <input type="password" placeholder="Password" required>
+        </div>
+        <button type="submit" class="login-btn">Sign In</button>
+        <p style="text-align: center; margin-top: 1rem;">
+            New user? <a href="#" style="color: var(--primary-color);">Register here</a>
+        </p>
+    </form>
+
+</body>
+</html>

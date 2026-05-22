@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food</title>
+	<link rel="icon" href="food.jpeg">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+			padding-top: 140px;
+        }
+
+		/* Replace header/nav styles */
+header {
+    background-color: #2c5f2d;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header-content {
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #1e401f;
+    padding: 15px 0;
+    border-top: 2px solid #3e7d41;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #3e7d41;
+    transform: translateY(-2px);
+}
+nav a.active {
+  color: #ffffff;
+  background-color: #ffc107;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+		h2 {
+            font-size: 32px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+			
+        }
+		p {
+            font-size: 1em;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+			}
+		.container {
+						max-width: 1200px;
+						margin: 0 auto;
+						padding: 20px;
+					}
+
+        
+        .dish-card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .food-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+        }
+
+        .food-table th, .food-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        .food-table th {
+            background-color: #228B22;
+            color: white;
+        }
+
+        .food-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 250px;
+            border-radius: 8px;
+            transition: transform 0.10;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+			background-color: #2c5f2d;
+			color: white;
+			text-align: center;
+			padding: 15px;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="header-content">
+        <h1>Discover Rwandan Cuisine</h1>
+    </div>
+    <nav>
+        <ul>
+             <li><a href="home.html">Home</a></li>
+			 <li><a href="place.html">Places</a></li>
+			 <li><a href="culture.HTML">Culture</a></li>
+			 <li><a href="food.html" class="active">Food</a></li>
+			 <li><a href="hotels.html">Hotels</a></li>
+			 <li><a href="activities.html">Activities</a></li>
+			 <li><a href="contact.html">Contact</a></li>
+			 <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <div class="container">
+        <section id="about" class="dish-card">
+            <h2>About Rwandan Food</h2>
+            <p>Rwandan cuisine features simple but flavorful dishes based on local produce including bananas, beans, sweet potatoes, and plantains. Staples include:</p>
+            <ul>
+                <li>Ugali (cornmeal porridge)</li>
+                <li>Ibihaza (pumpkin mixed with beans)</li>
+                <li>Isombe (cassava leaves with eggplant and spinach)</li>
+                <li>Brochettes (grilled meat skewers)</li>
+            </ul>
+        </section>
+
+        <section id="dishes">
+            <h2>Popular Rwandan Dishes</h2>
+            <table class="food-table">
+                <tr>
+                    <th>Dish Name</th>
+                    <th>Main Ingredients</th>
+                    <th>Description</th>
+                </tr>
+                <tr>
+                    <td>Ugali</td>
+                    <td>Cornmeal, Water</td>
+                    <td>Staple carbohydrate served with stews</td>
+                </tr>
+                <tr>
+                    <td>Isombe</td>
+                    <td>Cassava leaves, Eggplant, Spinach</td>
+                    <td>Nutritious vegetable stew</td>
+                </tr>
+                <tr>
+                    <td>Brochettes</td>
+                    <td>Goat/Beef meat, Spices</td>
+                    <td>Grilled meat skewers, street food favorite</td>
+                </tr>
+                <tr>
+                    <td>Mizuzu</td>
+                    <td>Fried plantains</td>
+                    <td>Sweet fried banana dessert</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="video">
+            <h2>Rwandan Food Documentary</h2>
+            <div class="video-wrapper">
+                <iframe  width="1130px" height="500px"
+				src="https://www.youtube.com/embed/PlgHW5I_4GA?si=5l4zu9d4FaiERpaS"> 
+             </iframe>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <h2>Food Gallery</h2>
+            <div class="gallery">
+                <img src="ugali.jpeg" alt="Ugali">
+                <img src="brochettes.jpeg" alt="Brochettes">
+                <img src="isombe.jpeg" alt="Isombe">
+                <img src="akabenz.jpeg" alt="Akabenz">
+                <img src="mizuzu.jpeg" alt="Mizuzu">
+                <img src="rwandan-spices.jpeg" alt="Spices">
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2023 Taste of Rwanda | Explore Our Rich Culinary Heritage</p>
+    </footer>
+</body>
+</html>
